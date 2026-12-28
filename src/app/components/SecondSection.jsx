@@ -48,7 +48,7 @@ export default function SecondSection() {
             {weddingInfo.map((item, index) => (
               <div
                 key={index}
-                className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm"
+                className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 pb-6 min-h-[220px] flex flex-col items-center text-center shadow-sm"
               >
                 <img
                   src={item.image}

@@ -42,9 +42,9 @@ export async function POST(request) {
       from: `"Wedding RSVP" <${process.env.EMAIL_USER}>`,
       to: "theneersaga@gmail.com",
       replyTo: process.env.EMAIL_USER,
-      subject: `New Wedding RSVP — ${name.trim()}`,
+      subject: `New Wedding Blessing — ${name.trim()}`,
       text: `
-New Wedding RSVP
+New Wedding Blessing
 
 Name: ${name.trim()}
 Blessing: ${blessing.trim()}
