@@ -70,7 +70,7 @@ export default function RSVPForm() {
         
         <h2
           id="rsvp-title"
-          className="mb-4 text-[36px] font-normal leading-tight text-[#38372d]"
+          className="mb-4 text-[24px] font-normal leading-tight text-[#38372d] font-semibold"
         >
          Drop Your Wishes
         </h2>
