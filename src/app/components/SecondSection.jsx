@@ -1,4 +1,5 @@
 import RSVP from "./RSVP";
+import RSVPButton from "./RSVPButton";
 
 export default function SecondSection() {
   const weddingInfo = [
@@ -62,6 +63,9 @@ export default function SecondSection() {
                 <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
                   {item.description}
                 </p>
+                <div className="flex flex-col items-center justify-center">
+                <RSVPButton />
+              </div>
               </div>
             ))}
           </div>
