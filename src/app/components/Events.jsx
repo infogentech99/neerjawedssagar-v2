@@ -119,7 +119,7 @@ export default function Events() {
 
 
         {/* Ring Ceremony */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/ring_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 md:mt-0 md:my-6 mb-6 mt-12">
               <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  tracking-[2px] text-center font-bold">
@@ -163,10 +163,10 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
         {/* Haldi & Mehendi */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <img
@@ -218,7 +218,7 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
         {/* Cocktail Evening */}
         <div className="flex flex-col items-center justify-center">
@@ -332,7 +332,7 @@ export default function Events() {
         </div>
 
         {/* Wedding Reception */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/reception_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <div className="flex w-full flex-row items-start justify-between">
@@ -392,7 +392,7 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
       </div>
     </>
   );
